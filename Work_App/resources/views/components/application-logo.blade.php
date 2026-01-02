@@ -1,0 +1,1 @@
+<img src="{{ asset('images/Euphoria-logo.png') }}" alt="" {{  $attributes }}>
